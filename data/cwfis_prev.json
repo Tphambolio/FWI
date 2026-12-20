@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:06:11.544Z",
+ "generated": "2026-12-20T23:37:06.527Z",
  "stations": {
   "Duck Lake AGCM": {
    "ffmc": 18.6,
@@ -519,7 +519,7 @@
    "repDate": "2026-12-07T12:00:00Z"
   }
  },
- "stationsStaleFrom": "2026-12-18T23:44:04.954Z",
+ "stationsStaleFrom": "2026-12-19T23:06:11.544Z",
  "bcStations": {
   "Glenevis AGCM": {
    "ffmc": 80,
@@ -2018,5 +2018,5 @@
    "repDate": "2026-12-07T12:00:00Z"
   }
  },
- "bcStationsStaleFrom": "2026-12-18T23:44:04.954Z"
+ "bcStationsStaleFrom": "2026-12-19T23:06:11.544Z"
 }
